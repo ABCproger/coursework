@@ -1,0 +1,14 @@
+# У репозиторії лише код, дані й модель; решту папки проєкту ігноруємо
+/*
+!/.gitignore
+!/README.md
+!/app.py
+!/heart_disease_analysis.ipynb
+!/requirements.txt
+!/data/
+/data/*
+!/data/heart_disease_uci.csv
+!/models/
+/models/*
+!/models/heart_disease_model.joblib
+.DS_Store
